@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#eaecf4"/>
+  <circle cx="200" cy="135" r="55" fill="#e74a3b"/>
+  <path d="M200 80 q8 -25 30 -30" stroke="#5a5c69" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="225" cy="62" rx="18" ry="9" fill="#1cc88a" transform="rotate(-25 225 62)"/>
+  <text x="200" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#858796">Belum ada gambar</text>
+</svg>
