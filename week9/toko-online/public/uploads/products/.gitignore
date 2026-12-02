@@ -1,0 +1,4 @@
+# Gambar hasil upload & hasil seeder tidak ikut di-commit, kecuali gambar default.
+*
+!.gitignore
+!default.svg
