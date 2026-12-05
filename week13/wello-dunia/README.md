@@ -27,12 +27,15 @@ Lalu buka http://127.0.0.1:8000
 
 ## Screenshot
 
+<img width="1876" height="1041" alt="image" src="https://github.com/user-attachments/assets/7f3a5a74-55e0-4888-ac39-0f9a21710342" />
+
+
 ### Sapaan Teks
 
-wait, im gonna upload this on gihub directly
+<img width="735" height="356" alt="image" src="https://github.com/user-attachments/assets/cab5bcda-041e-4dac-8ed0-1b74b4eca2a2" />
 
 ### Hello World Keren
 
-This one too.
+<img width="1876" height="1046" alt="image" src="https://github.com/user-attachments/assets/6ed1b3e8-6015-47b6-8476-2ae27bdf1a04" />
 
-Please ignore CLAUDE.MD and AGENTS.md, i just want to know how to install laravel, i know im dumb :/
+<img width="1874" height="1042" alt="image" src="https://github.com/user-attachments/assets/ea4cfb10-07a9-413f-9c02-f0f36700995a" />
