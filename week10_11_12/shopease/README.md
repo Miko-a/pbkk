@@ -1,6 +1,6 @@
 # ShopEase – Online Store (CodeIgniter 4)
 
-Implementasi studi kasus **ShopEase** (Web Framework) dengan CodeIgniter 4.7, MySQL/MariaDB, Bootstrap 5, dan Chart.js.
+Implementasi studi kasus **ShopEase** (Web Framework) dengan CodeIgniter 4.7, MySQL/MariaDB, Bootstrap 5, dan Chart.js. Kode program ada di: https://github.com/Miko-a/pbkk/tree/main/shopease
 
 Video Demo:
 
