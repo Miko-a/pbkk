@@ -2,6 +2,10 @@
 
 Implementasi studi kasus **ShopEase** (Web Framework) dengan CodeIgniter 4.7, MySQL/MariaDB, Bootstrap 5, dan Chart.js.
 
+Video Demo:
+
+[![Video demo ShopEase](https://img.youtube.com/vi/a7ZdmvEjCqE/maxresdefault.jpg)](https://youtu.be/a7ZdmvEjCqE)
+
 ## Menjalankan
 
 1. Nyalakan MySQL (XAMPP), lalu buat database:
