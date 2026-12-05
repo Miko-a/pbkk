@@ -2,9 +2,10 @@
 
 Implementasi studi kasus **ShopEase** (Web Framework) dengan CodeIgniter 4.7, MySQL/MariaDB, Bootstrap 5, dan Chart.js. Kode program ada di: https://github.com/Miko-a/pbkk/tree/main/shopease
 
-Video Demo:
+Video Demo (klik gambar / link):
 
 [![Video demo ShopEase](https://img.youtube.com/vi/a7ZdmvEjCqE/maxresdefault.jpg)](https://youtu.be/a7ZdmvEjCqE)
+> https://youtu.be/a7ZdmvEjCqE
 
 ## Menjalankan
 
