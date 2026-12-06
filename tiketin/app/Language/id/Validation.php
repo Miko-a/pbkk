@@ -1,0 +1,30 @@
+<?php
+
+// Pesan validasi berbahasa Indonesia (kunci yang tidak ada akan memakai bahasa Inggris bawaan CI4).
+return [
+    'required'                => '{field} wajib diisi.',
+    'required_with'           => '{field} wajib diisi.',
+    'valid_email'             => '{field} harus berupa alamat email yang valid.',
+    'min_length'              => '{field} minimal {param} karakter.',
+    'max_length'              => '{field} maksimal {param} karakter.',
+    'exact_length'            => '{field} harus {param} karakter.',
+    'matches'                 => '{field} tidak sama dengan {param}.',
+    'is_unique'               => '{field} sudah digunakan.',
+    'is_not_unique'           => '{field} tidak valid.',
+    'numeric'                 => '{field} harus berupa angka.',
+    'integer'                 => '{field} harus berupa bilangan bulat.',
+    'is_natural'              => '{field} harus berupa angka 0 atau lebih.',
+    'is_natural_no_zero'      => '{field} harus berupa angka lebih dari 0.',
+    'greater_than'            => '{field} harus lebih dari {param}.',
+    'greater_than_equal_to'   => '{field} minimal {param}.',
+    'less_than'               => '{field} harus kurang dari {param}.',
+    'less_than_equal_to'      => '{field} maksimal {param}.',
+    'in_list'                 => '{field} tidak valid.',
+    'valid_date'              => '{field} bukan tanggal yang valid.',
+    'regex_match'             => 'Format {field} tidak sesuai.',
+    'alpha_numeric_space'     => '{field} hanya boleh berisi huruf, angka, dan spasi.',
+    'is_image'                => '{field} harus berupa file gambar.',
+    'mime_in'                 => '{field} harus berformat JPG, PNG, atau WEBP.',
+    'max_size'                => 'Ukuran {field} maksimal {param} KB.',
+    'uploaded'                => '{field} gagal diunggah.',
+];

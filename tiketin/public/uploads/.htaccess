@@ -1,0 +1,10 @@
+# Direktori upload tidak boleh menjalankan kode (PRD 7.3)
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+<FilesMatch "\.(?i:php|phtml|phar|php[0-9]|pl|py|cgi|sh|exe)$">
+  Require all denied
+</FilesMatch>
+Options -ExecCGI -Indexes
+RemoveHandler .php .phtml
+AddType text/plain .php .phtml
