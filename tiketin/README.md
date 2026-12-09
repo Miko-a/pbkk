@@ -8,6 +8,13 @@ Ticket Officer mengelola acara, memverifikasi pembayaran, melakukan check-in, da
 
 <img width="386" height="741" alt="image" src="https://github.com/user-attachments/assets/4c542790-1e90-43f9-819b-d85bd83d0934" />
 
+<br>
+<br>
+Demo website (Klik video / Link): 
+
+[![Video demo tiketin](https://img.youtube.com/vi/nohDcrjexGU/hqdefault.jpg)](https://youtu.be/nohDcrjexGU)
+> https://youtu.be/nohDcrjexGU
+
 ## Fitur
 
 | Area | Isi |
