@@ -2,9 +2,9 @@
 <html lang="id"><head><meta charset="utf-8"><title>Bukti Transaksi</title>
 <style>
   @page { margin: 36px; }
-  body { font-family: 'DejaVu Sans', sans-serif; color: #0f172a; font-size: 12px; }
-  h1 { color: #123B72; font-size: 22px; margin: 0; } h1 span { color: #F59E0B; }
-  .muted { color: #64748b; } .right { text-align: right; } .center { text-align: center; }
+  body { font-family: 'DejaVu Sans', sans-serif; color: #14284B; font-size: 12px; }
+  h1 { color: #123B72; font-size: 22px; margin: 0; } h1 span { color: #E9A21A; }
+  .muted { color: #475569; } .right { text-align: right; } .center { text-align: center; }
   table { width: 100%; border-collapse: collapse; margin-top: 14px; }
   th { background: #F1F5F9; text-align: left; font-size: 10px; text-transform: uppercase; padding: 7px 8px; color: #475569; }
   td { padding: 7px 8px; border-bottom: 1px solid #e2e8f0; }

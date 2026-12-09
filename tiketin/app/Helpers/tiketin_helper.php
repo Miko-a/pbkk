@@ -188,8 +188,8 @@ if (! function_exists('poster_placeholder')) {
 
         $svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">'
             . "<defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"{$a}\"/><stop offset=\"1\" stop-color=\"{$b}\"/></linearGradient></defs>"
-            . '<rect width="800" height="500" fill="url(#g)"/><defs><pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#FBF3DF" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#d)"/>' . $deco
-            . "<g transform=\"translate(400 262) rotate({$rot})\" fill=\"none\" stroke=\"#FBF3DF\" stroke-width=\"9\" stroke-linejoin=\"round\" opacity=\".92\">"
+            . '<rect width="800" height="500" fill="url(#g)"/><defs><pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#F8FAFC" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#d)"/>' . $deco
+            . "<g transform=\"translate(400 262) rotate({$rot})\" fill=\"none\" stroke=\"#F8FAFC\" stroke-width=\"9\" stroke-linejoin=\"round\" opacity=\".92\">"
             . '<path d="M-130 -62h260a20 20 0 0 1 20 20v22a28 28 0 0 0 0 56v22a20 20 0 0 1-20 20h-260a20 20 0 0 1-20-20v-22a28 28 0 0 0 0-56v-22a20 20 0 0 1 20-20z"/>'
             . '<path d="M40 -62v144" stroke-dasharray="14 12"/></g></svg>';
 

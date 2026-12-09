@@ -68,7 +68,7 @@
   var revenue = <?= json_encode(array_column($d['chart'], 'revenue')) ?>;
   var el = document.getElementById('salesChart');
   if (!el || typeof Chart === 'undefined') { return; }
-  Chart.defaults.font.family = "'Poppins', sans-serif"; Chart.defaults.color = '#655D4D'; Chart.defaults.borderColor = 'rgba(156,140,107,.25)';
+  Chart.defaults.font.family = "'Poppins', sans-serif"; Chart.defaults.color = '#475569'; Chart.defaults.borderColor = 'rgba(100,116,139,.25)';
   new Chart(el, {
     data: { labels: labels, datasets: [
       { type: 'bar', label: 'Tiket terjual', data: tickets, backgroundColor: '#14284B', borderRadius: 3, yAxisID: 'y', order: 2 },

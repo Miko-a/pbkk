@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="<?= base_url('assets/css/fonts.css') ?>?v=1">
     <link rel="stylesheet" href="<?= base_url('assets/vendor/bootstrap/bootstrap.min.css') ?>">
     <link rel="stylesheet" href="<?= base_url('assets/vendor/bootstrap-icons/bootstrap-icons.min.css') ?>">
-    <link href="<?= base_url('assets/css/app.css') ?>?v=13" rel="stylesheet">
+    <link href="<?= base_url('assets/css/app.css') ?>?v=14" rel="stylesheet">
     <?= $this->renderSection('head') ?>
 </head>
 <body class="d-flex flex-column min-vh-100">

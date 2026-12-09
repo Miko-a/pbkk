@@ -7,9 +7,9 @@ $f = $report['filters'];
 <html lang="id"><head><meta charset="utf-8"><title><?= esc($report['title']) ?></title>
 <style>
   @page { margin: 30px 28px; }
-  body { font-family: 'DejaVu Sans', sans-serif; color: #0f172a; font-size: 9.5px; }
-  h1 { color: #123B72; font-size: 18px; margin: 0 0 2px; } h1 span { color: #F59E0B; }
-  .muted { color: #64748b; }
+  body { font-family: 'DejaVu Sans', sans-serif; color: #14284B; font-size: 9.5px; }
+  h1 { color: #123B72; font-size: 18px; margin: 0 0 2px; } h1 span { color: #E9A21A; }
+  .muted { color: #475569; }
   table { width: 100%; border-collapse: collapse; margin-top: 12px; }
   th { background: #123B72; color: #fff; text-align: left; font-size: 8.5px; text-transform: uppercase; padding: 6px 6px; }
   td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }

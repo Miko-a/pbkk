@@ -122,14 +122,14 @@ dan **uji konkurensi proses paralel** (14 pemesan berebut kuota 3 → tepat 3 be
 
 ## Desain antarmuka
 
-Gaya visual: **"tiket cetak"**. Kertas krem + tinta navy + cap merah bata + mustard, font serif (Fraunces) untuk judul,
+Gaya visual: **"tiket cetak"**. Latar abu-biru + tinta navy + cap merah bata + mustard, font serif (Fraunces) untuk judul,
 font mono (IBM Plex Mono) untuk kode dan label, tekstur kertas halus, bayangan keras ala cetakan, dan komponen tiket fisik
 (garis sobekan, lubang perforasi, cap "LUNAS"/"DIPAKAI", nomor seri, QR Code, barcode hias, sisi belakang berisi syarat masuk).
 Gerak hanya sebagai aksen (pita berjalan, tiket yang miring mengikuti kursor, cap yang "dicap", angka menghitung naik) dan
 **otomatis mati** bila pengguna mengaktifkan pengaturan *reduce motion*.
 
-> **Catatan terhadap PRD 9.1:** PRD menetapkan latar `#F1F5F9`. Latar dan nada permukaan sengaja dihangatkan menjadi krem
-> agar biru dan putih menyatu. Biru merek `#123B72` dan amber tetap menjadi warna utama. Barcode pada tiket hanya hiasan;
+> **Catatan terhadap PRD 9.1:** Latar halaman memakai `#F1F5F9` sesuai PRD, dengan permukaan kartu putih dan garis abu-biru.
+> Biru merek `#123B72` dan amber tetap menjadi warna utama. Barcode pada tiket hanya hiasan;
 > kredensial masuk yang sah adalah QR Code.
 
 ## Aset front-end (lokal)

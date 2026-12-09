@@ -7,23 +7,23 @@ $status = $t['status'] === 'valid' ? 'LUNAS' : ($t['status'] === 'used' ? 'SUDAH
 <style>
   @page { margin: 30px; }
   body { font-family: 'DejaVu Sans', sans-serif; color: #14284B; font-size: 11.5px; background: #fff; }
-  .ticket { border: 2.5px solid #14284B; border-radius: 12px; background: #FBF6E9; }
+  .ticket { border: 2.5px solid #14284B; border-radius: 12px; background: #FFFFFF; }
   table { width: 100%; border-collapse: collapse; }
   td { vertical-align: top; padding: 0; }
   .top { font-family: 'DejaVu Sans Mono', monospace; font-size: 9px; letter-spacing: 2px; text-transform: uppercase; border-bottom: 1.5px solid #14284B; padding-bottom: 7px; }
   .admit { color: #A9341A; text-align: right; }
   .title { font-family: 'DejaVu Serif', serif; font-weight: bold; font-size: 23px; line-height: 1.15; margin: 12px 0 8px; color: #14284B; }
   .class { display: inline-block; background: #E9A21A; border: 1.5px solid #14284B; font-family: 'DejaVu Sans Mono', monospace; font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: bold; padding: 2px 8px; }
-  .lbl { font-family: 'DejaVu Sans Mono', monospace; font-size: 8px; letter-spacing: 1.6px; text-transform: uppercase; color: #655D4D; margin-top: 11px; }
+  .lbl { font-family: 'DejaVu Sans Mono', monospace; font-size: 8px; letter-spacing: 1.6px; text-transform: uppercase; color: #475569; margin-top: 11px; }
   .val { font-size: 13px; font-weight: bold; margin-top: 2px; }
   .code { font-family: 'DejaVu Sans Mono', monospace; font-size: 15px; font-weight: bold; letter-spacing: 1.5px; }
-  .stubcell { width: 200px; border-left: 2px dashed #14284B; background: #EADFC8; text-align: center; padding: 16px 14px; }
+  .stubcell { width: 200px; border-left: 2px dashed #14284B; background: #E2E8F0; text-align: center; padding: 16px 14px; }
   .stubcell img.qr { width: 150px; height: 150px; background: #fff; padding: 5px; border: 1.5px solid #14284B; }
   .stubcell img.bars { width: 150px; height: 34px; margin-top: 10px; }
-  .gate { font-family: 'DejaVu Sans Mono', monospace; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; color: #655D4D; margin-bottom: 7px; }
+  .gate { font-family: 'DejaVu Sans Mono', monospace; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; color: #475569; margin-bottom: 7px; }
   .serial { font-family: 'DejaVu Sans Mono', monospace; font-size: 9px; letter-spacing: 1.5px; margin-top: 7px; color: #3D4E6E; }
   .stamp { display: inline-block; border: 3px double #C63F22; color: #A9341A; font-family: 'DejaVu Serif', serif; font-weight: bold; font-size: 14px; letter-spacing: 2px; padding: 3px 12px; margin-top: 14px; }
-  .foot { border-top: 1.5px dashed #9C8C6B; padding: 8px 18px; font-size: 9px; color: #655D4D; }
+  .foot { border-top: 1.5px dashed #64748B; padding: 8px 18px; font-size: 9px; color: #475569; }
 </style></head>
 <body>
 <div class="ticket">
