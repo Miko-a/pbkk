@@ -6,6 +6,8 @@ dibuat mengikuti dokumen `PRD_Aplikasi_TIKETIN_CodeIgniter4.pdf`.
 Customer mencari acara, memesan tiket, membayar, lalu mendapat e-ticket ber-QR Code. Admin, Organizer, dan
 Ticket Officer mengelola acara, memverifikasi pembayaran, melakukan check-in, dan melihat laporan.
 
+<img width="386" height="741" alt="image" src="https://github.com/user-attachments/assets/4c542790-1e90-43f9-819b-d85bd83d0934" />
+
 ## Fitur
 
 | Area | Isi |
